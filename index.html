@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spice House Restaurant</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Internal CSS */
+    #about { border-left: 6px solid #b23a1e; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Spice House</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section id="about">
+      <h2>About Us</h2>
+      <!-- Inline CSS -->
+      <p style="font-style: italic;">Fresh desi food, cooked with love.</p>
+    </section>
+    <section id="menu">
+      <h2>Our Menu</h2>
+      <ul>
+        <li>Chicken Biryani - Rs. 350</li>
+        <li>Seekh Kebab - Rs. 400</li>
+        <li class="extra hidden">Chicken Karahi - Rs. 1200</li>
+        <li class="extra hidden">Kheer - Rs. 200</li>
+      </ul>
+      <button id="toggleBtn" type="button">Show More</button>
+    </section>
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>Phone: 0300-0000000 | Email: info@spicehouse.example</p>
+      <form id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input id="name" type="text">
+        <label for="email">Email</label>
+        <input id="email" type="email">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4"></textarea>
+        <button type="submit">Send</button>
+        <p id="result" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Spice House</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
